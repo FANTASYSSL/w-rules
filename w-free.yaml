@@ -3,6 +3,9 @@ payload:
   - DOMAIN-SUFFIX,warp.dev
   - DOMAIN-SUFFIX,oyunfor.com
 
+  # Instagram 历史短域名
+  - DOMAIN-SUFFIX,instagr.am
+
   # Binance
   - DOMAIN-SUFFIX,binance.com
   - DOMAIN-SUFFIX,binance.vision
