@@ -4,20 +4,27 @@ payload:
   - PROCESS-NAME,Antigravity Helper
   - PROCESS-PATH-REGEX,/Applications/Claude.app/
   - PROCESS-NAME,Claude Helper
-  # 核心域名
-  - DOMAIN-SUFFIX,anthropic.com
-  - DOMAIN-SUFFIX,claude.ai
-  - DOMAIN-SUFFIX,claude.com
-  - DOMAIN-SUFFIX,clau.de
-  - DOMAIN-SUFFIX,claudemcpclient.com
-  - DOMAIN-SUFFIX,claudeusercontent.com
+  # Anthropic GeoSite 补充
   - DOMAIN-SUFFIX,anthropicusercontent.com
-  # CDN 和静态资源
-  - DOMAIN,servd-anthropic-website.b-cdn.net
   - DOMAIN,anthropic.com.cdn.cloudflare.net
-  # 认证 / 内容
   - DOMAIN,anthropic.auth0.com
   - DOMAIN,anthropic-com.ghost.io
+  # Claude 身份验证（Persona）
+  - DOMAIN,inquiry.withpersona.com
+  # OpenAI 登录与静态资源
+  - DOMAIN,cdn.openaimerge.com
+  - DOMAIN,cdn.workos.com
+  - DOMAIN,forwarder.workos.com
+  - DOMAIN,frontend-apps-multi-region.workos.com
+  - DOMAIN,setup.workos.com
+  - DOMAIN,images.workoscdn.com
+  # OpenAI 邮件链接（SendGrid）
+  - DOMAIN-SUFFIX,ct.sendgrid.net
+  # Meta AI
+  - DOMAIN-SUFFIX,meta.ai
+  - DOMAIN-SUFFIX,metaaiusercontent.com
+  - DOMAIN-SUFFIX,metaaivm.com
+  - DOMAIN-SUFFIX,muse.ai
   # 监控和遥测
   - DOMAIN-SUFFIX,sentry.io
   - DOMAIN-SUFFIX,statsigapi.net
@@ -25,9 +32,11 @@ payload:
   - DOMAIN,browser-intake-us5-datadoghq.com
   - DOMAIN-KEYWORD,datadog
   - DOMAIN-KEYWORD,sift
-  # 客服 / 第三方 widget
+  # 客服聊天及 WebSocket（Intercom）
   - DOMAIN-SUFFIX,intercom.io
   - DOMAIN-SUFFIX,intercomcdn.com
+  - DOMAIN-SUFFIX,intercom-chat.com
+  # 第三方访问统计（Fathom）
   - DOMAIN,cdn.usefathom.com
   # IP 段 / ASN 兜底
   - IP-CIDR,160.79.104.0/21,no-resolve
