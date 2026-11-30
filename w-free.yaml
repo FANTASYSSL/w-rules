@@ -47,5 +47,30 @@ payload:
   - DOMAIN-SUFFIX,appstoreprice.org
   - DOMAIN-SUFFIX,anyrouter.top
 
-  # docker pull 镜像
+  # Docker 官方镜像仓库
+  - DOMAIN-SUFFIX,docker.io
+  - DOMAIN,hub.docker.com
+
+  # Docker 镜像下载 CDN
+  - DOMAIN,production.cloudflare.docker.com
+  - DOMAIN,production.cloudfront.docker.com
+  - DOMAIN,docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
+
+  # Docker 安装包及更新
+  - DOMAIN,desktop.docker.com
+  - DOMAIN,download.docker.com
+
+  # 指定分流的镜像代理
   - DOMAIN-SUFFIX,dockerproxy.com
+  - DOMAIN-SUFFIX,dockerproxy.net
+
+  # 国外容器镜像仓库
+  - DOMAIN,ghcr.io
+  - DOMAIN-SUFFIX,quay.io
+  - DOMAIN-SUFFIX,gcr.io
+  - DOMAIN,registry.k8s.io
+  - DOMAIN,mcr.microsoft.com
+  - DOMAIN-SUFFIX,data.mcr.microsoft.com
+
+  # npm 仓库
+  - GEOSITE,npmjs
