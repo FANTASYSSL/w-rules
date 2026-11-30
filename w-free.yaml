@@ -46,3 +46,6 @@ payload:
   - DOMAIN-SUFFIX,pockyt.io
   - DOMAIN-SUFFIX,appstoreprice.org
   - DOMAIN-SUFFIX,anyrouter.top
+
+  # docker pull 镜像
+  - DOMAIN-SUFFIX,dockerproxy.com
