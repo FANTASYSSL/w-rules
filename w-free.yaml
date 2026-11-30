@@ -74,3 +74,6 @@ payload:
 
   # npm 仓库
   - GEOSITE,npmjs
+
+  # jsDelivr
+  - DOMAIN-SUFFIX,jsdelivr.fyi
