@@ -135,6 +135,15 @@ payload:
   - DOMAIN,marketplace.cursorapi.com
   - DOMAIN,open-vsx.org
 
+  # Linux 发行版官方软件源（apt / yum / dnf / apk，仅海外官方域名）
+  - GEOSITE,ubuntu
+  - GEOSITE,debian
+  - GEOSITE,fedora
+  - DOMAIN-SUFFIX,centos.org
+  - DOMAIN-SUFFIX,almalinux.org
+  - DOMAIN-SUFFIX,rockylinux.org
+  - DOMAIN-SUFFIX,alpinelinux.org
+
   # 主文件已加（已在主配置通过 OR 规则分流到「🆓 自由定义」，保留注释作记录）
   # - GEOSITE,discord
   # - GEOSITE,github
