@@ -2,6 +2,7 @@ payload:
   - DOMAIN-SUFFIX,pstmn.io
   - DOMAIN-SUFFIX,warp.dev
   - DOMAIN-SUFFIX,oyunfor.com
+  - DOMAIN-SUFFIX,obsidian.md
 
   # 海外社交平台（Instagram / Facebook / TikTok）
   - GEOSITE,instagram
