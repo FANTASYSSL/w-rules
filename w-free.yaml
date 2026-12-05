@@ -127,6 +127,14 @@ payload:
   - DOMAIN,cache-redirector.jetbrains.com
   - DOMAIN,plugins.jetbrains.com
 
+  # VS Code / Cursor 插件市场及下载（仅插件，不含 AI 接口）
+  - DOMAIN,marketplace.visualstudio.com
+  - DOMAIN-SUFFIX,vsassets.io
+  - DOMAIN-SUFFIX,vscode-cdn.net
+  - DOMAIN-SUFFIX,vscode-unpkg.net
+  - DOMAIN,marketplace.cursorapi.com
+  - DOMAIN,open-vsx.org
+
   # 主文件已加（已在主配置通过 OR 规则分流到「🆓 自由定义」，保留注释作记录）
   # - GEOSITE,discord
   # - GEOSITE,github
