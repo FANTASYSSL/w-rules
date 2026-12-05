@@ -3,35 +3,34 @@ payload:
   - DOMAIN-SUFFIX,warp.dev
   - DOMAIN-SUFFIX,oyunfor.com
 
-  # Instagram 历史短域名
+  # 海外社交平台（Instagram / Facebook / TikTok）
+  - GEOSITE,instagram
+  - GEOSITE,facebook
+  - GEOSITE,tiktok
+
+  # Instagram 历史短域名（GEOSITE,instagram 未收录）
   - DOMAIN-SUFFIX,instagr.am
 
   # Binance
-  - DOMAIN-SUFFIX,binance.com
-  - DOMAIN-SUFFIX,binance.vision
+  - GEOSITE,binance
   - DOMAIN-SUFFIX,binancefuture.com
 
   # OKX
-  - DOMAIN-SUFFIX,okx.com
+  - GEOSITE,okx
 
-  # Bitget
+  # Bitget（无独立 GEOSITE）
   - DOMAIN-SUFFIX,bitget.com
 
   # Gate.io
+  - GEOSITE,gateio
   - DOMAIN-SUFFIX,gateio.ws
-  - DOMAIN-SUFFIX,gateapi.io
-  - DOMAIN-SUFFIX,gate.com
-  - DOMAIN-SUFFIX,gate.io
 
   # Bybit
-  - DOMAIN-SUFFIX,bybit.com
-  - DOMAIN-SUFFIX,bytick.com
+  - GEOSITE,bybit
   - DOMAIN-SUFFIX,bybit.nl
   - DOMAIN-SUFFIX,bybit.tr
-  - DOMAIN-SUFFIX,bybit.kz
   - DOMAIN-SUFFIX,bybitgeorgia.ge
   - DOMAIN-SUFFIX,bybit.ae
-  - DOMAIN-SUFFIX,bybit.eu
   - DOMAIN-SUFFIX,bybit.id
 
   # Crypto gift card stores
@@ -77,3 +76,58 @@ payload:
 
   # jsDelivr
   - DOMAIN-SUFFIX,jsdelivr.fyi
+
+  # 编程语言与包管理（GEOSITE）
+  - GEOSITE,python
+  - GEOSITE,nodejs
+  - GEOSITE,anaconda
+  - GEOSITE,golang
+  - GEOSITE,rust
+  - GEOSITE,java
+  - GEOSITE,dart
+  - GEOSITE,flutter
+  - GEOSITE,ruby
+  - GEOSITE,scala
+  - GEOSITE,haskell
+  - GEOSITE,perl
+  - GEOSITE,swift
+  - GEOSITE,homebrew
+
+  # Python 工具链（uv / ruff）
+  - DOMAIN-SUFFIX,astral.sh
+
+  # Java 构建工具与仓库（Maven / Gradle / Spring / Google Maven）
+  - DOMAIN-SUFFIX,maven.org
+  - DOMAIN,repo.maven.apache.org
+  - DOMAIN-SUFFIX,gradle.org
+  - DOMAIN,repo.spring.io
+  - DOMAIN,dl.google.com
+  - DOMAIN,maven.google.com
+
+  # AI 模型与算子库下载（Hugging Face / PyTorch / CUDA / Ollama）
+  - GEOSITE,huggingface
+  - DOMAIN-SUFFIX,pytorch.org
+  - DOMAIN,developer.download.nvidia.com
+  - DOMAIN-SUFFIX,ollama.com
+  - DOMAIN,registry.ollama.ai
+
+  # C / C++ 工具链与包管理
+  - DOMAIN-SUFFIX,cmake.org
+  - DOMAIN-SUFFIX,gnu.org
+  - DOMAIN-SUFFIX,llvm.org
+  - DOMAIN-SUFFIX,conan.io
+  - DOMAIN-SUFFIX,msys2.org
+  - DOMAIN-SUFFIX,boost.org
+
+  # JetBrains 安装包及插件下载
+  - DOMAIN,download.jetbrains.com
+  - DOMAIN,download-cdn.jetbrains.com
+  - DOMAIN,download-cf.jetbrains.com
+  - DOMAIN,cache-redirector.jetbrains.com
+  - DOMAIN,plugins.jetbrains.com
+
+  # 主文件已加（已在主配置通过 OR 规则分流到「🆓 自由定义」，保留注释作记录）
+  # - GEOSITE,discord
+  # - GEOSITE,github
+  # - GEOSITE,gitlab
+  # - GEOSITE,docker
